@@ -49,3 +49,43 @@ ul
 {
     grid-column: span 2;
 }
+.scoreboard {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.scoreboard table {
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+.female-box button, .singer-box button {
+    display: block;
+    margin: 10px auto 0;
+}
+@media (max-width: 1200px) {
+    .female-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+@media (max-width: 900px) {
+    .female-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .wide-box {
+        grid-column: span 1;
+    }
+
+    .male-grid {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .singer-box {
+        width: 100%;
+    }
+
+    .female-box img, .singer-box img {
+        display: none;
+    }
+}
